@@ -48,7 +48,7 @@ linkedin_username: parth-patel-45939a1a2
 #    - Images ![alt text](/images/landscape-trees.jpg "Trees")
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-    Hello, my name is Parth Patel, I'm a Software developer with over 3 years experience currently specialising in <mark>React</mark> development.
+    Hello, my name is Parth Patel, I'm a Software developer with over 3 years experience currently specialising in Software Analysis.
     I am currently working for The Wawanesa Life Insurance Company as a Solutions Analyst on their internal Policy Control System, PASS.
 
     As a recent computer science graduate from the University of Manitoba, I possess a deep passion for all things related to computer science, with a particular interest in database management and software development. 
@@ -78,10 +78,10 @@ content:
         border: weak  # Value of `weak` will display a weak border below this item. # Any 
                       # other value (or no value) means no border will be displayed
         title: COVID-19 Research Project
-        link: 
-        link_text: 
+        link: github.com/patelp24-git/COVID19-Research-Project
+        link_text: github.com/patelp24-git/COVID19-Research-Project
         additional_links:
-          - title: 
+          - title: github.com/patelp24-git/COVID19-Research-Project
             icon: fab fa-github
             url: 
         quote: >
@@ -92,10 +92,10 @@ content:
           - Played a crucial role in the success of the project by utilizing advanced programming skills to develop a reliable and efficient machine learning model.
       - layout: top-middle
         title: Fitness Tracker
-        link: 
-        link_text: 
+        link: github.com/patelp24-git/Fitness-Tracker-App
+        link_text: github.com/patelp24-git/Fitness-Tracker-App
         additional_links:
-          - title: 
+          - title: github.com/patelp24-git/Fitness-Tracker-App 
             icon: fab fa-github
             url: 
         quote: >
@@ -141,7 +141,7 @@ content:
         border: weak
       - layout: left
         title: Junior Software Developer (Co-op)
-        sub_title: Government of Manitoba - Department of Families
+        sub_title: 24/7 Intouch - Laivly
         caption: October 2021 - April 2022
         link: laivly.com/
         description: | # this will include new lines to allow paragraphs
