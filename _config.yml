@@ -6,38 +6,27 @@ repository: Git repository where your resume will be hosted, only required if yo
 version: 2
 
 # Personal info
-name: Your Name
-title: Your job title
-email: Your email (optional)
-# email_title: Email (Email title override)
-phone: Your phone number (optional)
+name: Parth Patel
+title: Software Developer | Solutions Analyst
+email: patelp24@myumanitoba.ca
 # phone_title: Phone (Phone title override)
-website: Your website (eg. https://google.com)(optional)
+website: https://patelp24-git.github.io/
 # website_title: Web (Website title override)
 
 # Dark Mode (true/false/never)
 darkmode: false
 
 # Social links
-twitter_username: jekyllrb
-github_username:  jekyll
-stackoverflow_username: "00000001"
-dribbble_username: jekyll
-facebook_username: jekyll
-flickr_username: jekyll
-instagram_username: jekyll
-linkedin_username: jekyll
-xing_username: jekyll
-pinterest_username: jekyll
-youtube_username: jekyll
-orcid_username: 0000-0000-0000-0000
-googlescholar_username: D847cGsAAAAJ
+twitter_username: _parth_k_patel_
+github_username:  patelp24-git
+instagram_username: iamparth.patel
+linkedin_username: parth-patel-45939a1a2
 
 # Additional icon links
-additional_links:
-- title: Link name
-  icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-  url: Link url (eg. https://google.com)
+# additional_links:
+# - title: Link name
+#  icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
+#  url: Link url (eg. https://google.com)
 # - title: another link
 #   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
 #   url: Link url (eg. https://google.com)
@@ -50,66 +39,135 @@ additional_links:
 
 # About Section
 # about_title: About Me (Use this to override about section title)
-about_profile_image: Directory of profile image (eg. images/profile.jpg)
-about_content: | # this will include new lines to allow paragraphs
-  Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
+# Write an awesome description about yourself here, this supports markdown, so you can add [links](http://foobar.com) and highlight things <mark>like this</mark>.
 
-  You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
-    - Lists
-    - Tables
-    - <a href="google.com">Links</a>
-    - Images ![alt text](/images/landscape-trees.jpg "Trees")
+#  You can even add paragraphs by using empty lines like this and add anything else [markdown](https://www.markdownguide.org/getting-started#what-is-markdown) supports such as
+#    - Lists
+#    - Tables
+#    - <a href="google.com">Links</a>
+#    - Images ![alt text](/images/landscape-trees.jpg "Trees")
+about_profile_image: images/profile.jpg
+about_content: | # this will include new lines to allow paragraphs
+    Hello, my name is Parth Patel, I'm a Software developer with over 3 years experience currently specialising in <mark>React</mark> development.
+    I am currently working for The Wawanesa Life Insurance Company as a Solutions Analyst on their internal Policy Control System, PASS.
+
+    As a recent computer science graduate from the University of Manitoba, I possess a deep passion for all things related to computer science, with a particular interest in database management and software development. 
+    With a talent for rapid learning and long-term retention, I excel in any environment and am committed to continuously expanding my skill set. 
+    My love of learning extends beyond individual growth, as I enjoy sharing my knowledge with colleagues from diverse backgrounds, allowing me to seamlessly integrate into any team.
 
 content:
   - title: Projects # Title for the section
     layout: list # Type of content section (list/text)
     content:
-      - layout: left
+      - layout: top-middle
         border: weak  # Value of `weak` will display a weak border below this item. # Any 
                       # other value (or no value) means no border will be displayed
-        title: Project name
-        link: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-        link_text: Link Text
+        title: E-Book-Hub
+        link: github.com/patelzil/E-Book-Hub
+        link_text: github.com/patelzil/E-Book-Hub
         additional_links:
-          - title:  Github page for project (eg. sproogen/modern-resume-theme)
+          - title: github.com/patelzil/E-Book-Hub
             icon: fab fa-github
-            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-          - title:  Github page for project (eg. sproogen/modern-resume-theme)
-            icon: fab fa-github
-            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
+            url: https://github.com/patelzil/E-Book-Hub
         quote: >
-          Short overview of the project (optional)
+          E-Book-Hub will be a web application that develops an interest to its users towards reading electronic books in an easily viewable layout of all popular books.
         description: | # this will include new lines to allow paragraphs
-          Description about the work on/with the project
+          - As a Full-stack developer, managed a MERN stack project that enabled users to create/edit profiles and purchase/rent eBooks using a secure Stripe payment gateway, while following Agile methodologies and DevOps pipeline.
+          - Contributed significantly to the project's success by implementing essential features such as CI/CD with GitHub Actions and Docker, Stripe Payment API integration, PDF document viewer, and developing the ReactJS front-end user interface.
+      - layout: top-middle
+        border: weak  # Value of `weak` will display a weak border below this item. # Any 
+                      # other value (or no value) means no border will be displayed
+        title: COVID-19 Research Project
+        link: 
+        link_text: 
+        additional_links:
+          - title: 
+            icon: fab fa-github
+            url: 
+        quote: >
+          This COVID-19 research project utilized various machine learning techniques, including Linear Regression, Principal Component Analysis, Random Forest Classifier, and Confusion Matrix, to demonstrate the correlation between COVID-19 symptoms and test results.
+        description: | # this will include new lines to allow paragraphs
+          - Developed a machine learning project that demonstrated the correlation between COVID-19 symptoms and test results.
+          - Implemented a Random Forest Classifier and a Confusion Matrix that accurately predicted and analyzed the actual vs. predicted test results.
+          - Played a crucial role in the success of the project by utilizing advanced programming skills to develop a reliable and efficient machine learning model.
+      - layout: top-middle
+        title: Fitness Tracker
+        link: 
+        link_text: 
+        additional_links:
+          - title: 
+            icon: fab fa-github
+            url: 
+        quote: >
+          E-Book-Hub will be a web application that develops an interest to its users towards reading electronic books in an easily viewable layout of all popular books.
+        description: | # this will include new lines to allow paragraphs
+          - Led a Full-stack development team to build a MERN stack project that enabled users to create and edit profiles, purchase, and rent eBooks via a secure Stripe payment gateway. Utilized Agile methodologies and followed the DevOps pipeline to ensure timely delivery and high-quality code.
+          - Contributed significantly to the project's success by implementing essential features such as CI/CD with GitHub Actions and Docker, Stripe Payment API integration, PDF document viewer, and developing the ReactJS front-end user interface.
   - title: Experience
     layout: list
     content:
-      - layout: right
-        title: Company name
-        sub_title: Job title
-        caption: Date Range (eg. November 2016 - present)
-        link: Link to company (optional)
-        quote: >
-          Short description of the company (optional)
+      - layout: left
+        title: Solutions Analyst I
+        sub_title: The Wawanesa Life Insurance Company
+        caption: September 2022 - present
+        link: www.wawanesalife.com
         description: | # this will include new lines to allow paragraphs
-          Description of role
+          - Participate in requirement sessions with both business and system teams, and contribute to the analysis, design, and documentation of both system and business requirements for application enhancements and projects.
+          - Perform quality assurance testing (QAT) by developing test cases based on requirements, documentation, and defect resolutions.
+          - Develop complex SQL queries to aid in the analysis of production issues and errors.
+          - Effectively communicate system solutions in both technical and business terms. Deliver demonstrations to the business team while addressing any related issues, and ensuring that business requirements are met.
+        border: weak
+      - layout: left
+        title: Junior Web and Application Developer
+        sub_title: Government of Manitoba - Digital and Technology Solutions
+        caption: May 2022 - August 2022
+        link: www.gov.mb.ca/central/BTT/index.html
+        description: | # this will include new lines to allow paragraphs
+          - Designed, developed, and maintained electronic forms for customers, ensuring that the forms were accessible using tools such as WAVE.
+          - Tested the developed electronic forms by performing User Acceptance Testing across different browsers using developer tools and identified critical edge cases.
+          - Retrieved data from test submissions and used XML and tools such as Excel to ensure the consistency of the extracted data when stored in the database.
+          - Developed a code package that utilized Google Maps API to automatically populate users' addresses and display them on a live map.
+        border: weak
+      - layout: left
+        title: Web Publisher Assistant
+        sub_title: Government of Manitoba - Department of Families
+        caption: October 2021 - April 2022
+        link: www.gov.mb.ca/fs/
+        description: | # this will include new lines to allow paragraphs
+          - Created fillable PDF forms for various program areas within the department and ensured that the documents were fully accessible.
+          - Developed, maintained, and designed departmental websites using SharePoint and published them in the production environment.
+          - Assisted departmental staff in utilizing productivity tools, scheduled Zoom webinars and meetings upon request, and provided technical support to attendees.
+          - Developed a Python script that extracts data from several Word files and stores it into a single Excel file, saving time and effort.
+        border: weak
+      - layout: left
+        title: Junior Software Developer (Co-op)
+        sub_title: Government of Manitoba - Department of Families
+        caption: October 2021 - April 2022
+        link: laivly.com/
+        description: | # this will include new lines to allow paragraphs
+          - Modernized several components of an existing scheduling application using a new technology stack to accommodate changing requirements
+          - Demonstrated effective communication skills across multiple teams and collaboratively resolved issues to improve the efficiency and effectiveness of the existing scheduling application
+          - Worked collaboratively with team members to develop a newer version of the existing scheduling tool, which provides a more convenient and faster method for accessing schedules
+          - Completed several Udemy courses to enhance my knowledge of the MVC design patterns, .NET framework, and vue.js 
   - title: Education
     layout: list
     content:
-      - layout: top-right
-        title: Institution name
-        sub_title: Qualifications (eg. BA Performing Arts)
-        caption: Date Range (eg. 2016 - 2019)
-        quote: >
-          Short institution or course description (optional)
+      - layout: top-left
+        title: Bachelors of Science, Computer Science, Major, Co-op
+        sub_title: University of Manitoba
+        caption: 2018 - 2023
+        link: umanitoba.ca/explore/programs-of-study/computer-science-bsc
         description: | # this will include new lines to allow paragraphs
-          Description of qualification
-  - title: A Little More About Me
+         - As a computer science student at the University of Manitoba, I pursued a rigorous academic program that provided me with a strong foundation in core computer science concepts, such as algorithms, programming languages, data structures, and software engineering principles. 
+         - I engaged in hands-on projects and research opportunities that challenged me to apply my knowledge to real-world problems, and I collaborated with peers to develop my problem-solving skills and critical thinking abilities. 
+         - Throughout my tenure, I demonstrated a strong work ethic, a passion for learning, and a dedication to excellence, positioning myself well for future success in the field of computer science.
+  - title: Interests
     layout: text
     content: | # this will include new lines to allow paragraphs
-      This is where you can write a little more about yourself. You could title this section **Interests** and include some of your other interests.
-
-      Or you could title it **Skills** and write a bit more about things that make you more desirable, like *leadership* or *teamwork*
+      My interests and hobbies include playing team sports such as tennis, badminton, and cricket. 
+      I also enjoy going to the gym regularly to stay fit. 
+      
+      In addition, I work on personal programming projects using various languages and contribute to the open-source code community.
 
 # Footer
 footer_show_references: true
