@@ -1,13 +1,8 @@
----
-layout: default
-title: Parth Patel
----
-
 # Parth Patel
 > - Email: [patelp24@myumanitoba.ca](mailto:patelp24@myumanitoba.ca)
 > - Phone: 431-388-1605
 > - GitHub: [parth.patel](https://github.com/patelp24-git)
-> - Linked In: [parth-patel-45939a1a2](https://www.linkedin.com/in/parth-patel-45939a1a2)
+> - Linked In: [parth-patel](https://www.linkedin.com/in/parth-patel-45939a1a2)
 
 ## Professional Summary
 A computer science student at the University of Manitoba since Software Quality Assurance 2018. I have a passion for everything in computer science, but I have Software System Analysis a strong interest in databases and software development. I have a tendency to learn rapidly and retain information for a significant amount of time which helps me to work well in any environment. I really enjoy learning new things and share knowledge with people from various backgrounds which allows me to easily blend in teams.

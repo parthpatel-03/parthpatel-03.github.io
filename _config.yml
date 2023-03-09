@@ -17,9 +17,7 @@ website: https://patelp24-git.github.io/
 darkmode: false
 
 # Social links
-twitter_username: _parth_k_patel_
 github_username:  patelp24-git
-instagram_username: iamparth.patel
 linkedin_username: parth-patel-45939a1a2
 
 # Additional icon links
@@ -74,35 +72,35 @@ content:
         description: | # this will include new lines to allow paragraphs
           - As a Full-stack developer, managed a MERN stack project that enabled users to create/edit profiles and purchase/rent eBooks using a secure Stripe payment gateway, while following Agile methodologies and DevOps pipeline.
           - Contributed significantly to the project's success by implementing essential features such as CI/CD with GitHub Actions and Docker, Stripe Payment API integration, PDF document viewer, and developing the ReactJS front-end user interface.
+
+              **Technology Stack**: <mark>Node.js</mark>  <mark>Express.js</mark>  <mark>React.js</mark>  <mark>GitHub</mark>  <mark>SourceTree</mark>  <mark>Stripe Payment API</mark>  <mark>MongoDB</mark>
       - layout: top-middle
         border: weak  # Value of `weak` will display a weak border below this item. # Any 
                       # other value (or no value) means no border will be displayed
-        title: COVID-19 Research Project
-        link: github.com/patelp24-git/COVID19-Research-Project
-        link_text: github.com/patelp24-git/COVID19-Research-Project
+        title: Fitness Tracker
+        link: github.com/patelp24-git/Fitness-Tracker
+        link_text: github.com/patelp24-git/Fitness-Tracker
         additional_links:
-          - title: github.com/patelp24-git/COVID19-Research-Project
+          - title: github.com/patelp24-git/Fitness-Tracker 
             icon: fab fa-github
-            url: 
+            url: https://github.com/patelp24-git/Fitness-Tracker
+        quote: >
+          Fitness companion is a adaptive and personlized fitness application that tracks its users' daily steps, calculates their Body Mass Index (BMI) and keeps up to its users' information to provide accurate measure of their daily fitness goals.
+        description: | # this will include new lines to allow paragraphs
+          - Developed an Android application that allows users to track their daily steps, compare their BMI, and edit/update their profile, with the ability to log in and out of their account.
+          - Contributed to the project by implementing a HSQLDB backend, BMI comparator, user profile management, and user authentication functionalities.
+
+              **Technology Stack**: <mark>Android Studio</mark>  <mark>Java</mark>  <mark>XML</mark>  <mark>HSQLDB</mark>  <mark>JUnit Testing</mark>
+      - layout: top-middle
+        title: COVID-19 Research Project
         quote: >
           This COVID-19 research project utilized various machine learning techniques, including Linear Regression, Principal Component Analysis, Random Forest Classifier, and Confusion Matrix, to demonstrate the correlation between COVID-19 symptoms and test results.
         description: | # this will include new lines to allow paragraphs
           - Developed a machine learning project that demonstrated the correlation between COVID-19 symptoms and test results.
           - Implemented a Random Forest Classifier and a Confusion Matrix that accurately predicted and analyzed the actual vs. predicted test results.
           - Played a crucial role in the success of the project by utilizing advanced programming skills to develop a reliable and efficient machine learning model.
-      - layout: top-middle
-        title: Fitness Tracker
-        link: github.com/patelp24-git/Fitness-Tracker-App
-        link_text: github.com/patelp24-git/Fitness-Tracker-App
-        additional_links:
-          - title: github.com/patelp24-git/Fitness-Tracker-App 
-            icon: fab fa-github
-            url: 
-        quote: >
-          E-Book-Hub will be a web application that develops an interest to its users towards reading electronic books in an easily viewable layout of all popular books.
-        description: | # this will include new lines to allow paragraphs
-          - Led a Full-stack development team to build a MERN stack project that enabled users to create and edit profiles, purchase, and rent eBooks via a secure Stripe payment gateway. Utilized Agile methodologies and followed the DevOps pipeline to ensure timely delivery and high-quality code.
-          - Contributed significantly to the project's success by implementing essential features such as CI/CD with GitHub Actions and Docker, Stripe Payment API integration, PDF document viewer, and developing the ReactJS front-end user interface.
+
+              **Technology Stack**: <mark>Python</mark>  <mark>scikit-learn</mark>  <mark>Anaconda</mark>  <mark>Jupyter</mark>
   - title: Experience
     layout: list
     content:
@@ -116,6 +114,8 @@ content:
           - Perform quality assurance testing (QAT) by developing test cases based on requirements, documentation, and defect resolutions.
           - Develop complex SQL queries to aid in the analysis of production issues and errors.
           - Effectively communicate system solutions in both technical and business terms. Deliver demonstrations to the business team while addressing any related issues, and ensuring that business requirements are met.
+
+              **Technology Stack**: <mark>SQL</mark> <mark>SharePoint</mark>  <mark>Confluence</mark>  <mark>Jira</mark>
         border: weak
       - layout: left
         title: Junior Web and Application Developer
@@ -127,6 +127,8 @@ content:
           - Tested the developed electronic forms by performing User Acceptance Testing across different browsers using developer tools and identified critical edge cases.
           - Retrieved data from test submissions and used XML and tools such as Excel to ensure the consistency of the extracted data when stored in the database.
           - Developed a code package that utilized Google Maps API to automatically populate users' addresses and display them on a live map.
+
+              **Technology Stack**: <mark>HTML</mark>  <mark>CSS</mark>  <mark>JavaScript</mark>  <mark>C#</mark>  <mark>React</mark>  <mark>API Development</mark>
         border: weak
       - layout: left
         title: Web Publisher Assistant
@@ -138,6 +140,8 @@ content:
           - Developed, maintained, and designed departmental websites using SharePoint and published them in the production environment.
           - Assisted departmental staff in utilizing productivity tools, scheduled Zoom webinars and meetings upon request, and provided technical support to attendees.
           - Developed a Python script that extracts data from several Word files and stores it into a single Excel file, saving time and effort.
+
+              **Technology Stack**: <mark>HTML</mark>  <mark>CSS</mark>  <mark>JavaScript</mark>  <mark>SharePoint</mark>  <mark>Python</mark>
         border: weak
       - layout: left
         title: Junior Software Developer (Co-op)
@@ -149,10 +153,12 @@ content:
           - Demonstrated effective communication skills across multiple teams and collaboratively resolved issues to improve the efficiency and effectiveness of the existing scheduling application
           - Worked collaboratively with team members to develop a newer version of the existing scheduling tool, which provides a more convenient and faster method for accessing schedules
           - Completed several Udemy courses to enhance my knowledge of the MVC design patterns, .NET framework, and vue.js 
+
+              **Technology Stack**: <mark>C#</mark>  <mark>Vue.js</mark>  <mark>.NET framework</mark>  <mark>Jira</mark>  <mark>Bitbucket</mark>  <mark>TeamCity</mark>
   - title: Education
     layout: list
     content:
-      - layout: top-left
+      - layout: left
         title: Bachelors of Science, Computer Science, Major, Co-op
         sub_title: University of Manitoba
         caption: 2018 - 2023
@@ -161,6 +167,8 @@ content:
          - As a computer science student at the University of Manitoba, I pursued a rigorous academic program that provided me with a strong foundation in core computer science concepts, such as algorithms, programming languages, data structures, and software engineering principles. 
          - I engaged in hands-on projects and research opportunities that challenged me to apply my knowledge to real-world problems, and I collaborated with peers to develop my problem-solving skills and critical thinking abilities. 
          - Throughout my tenure, I demonstrated a strong work ethic, a passion for learning, and a dedication to excellence, positioning myself well for future success in the field of computer science.
+         
+            **Languages Learned**: <mark>Java</mark>  <mark>Python</mark>  <mark>Git</mark>  <mark>C , C++</mark>  <mark>JavaScript</mark>  <mark>SQL</mark>
   - title: Interests
     layout: text
     content: | # this will include new lines to allow paragraphs
