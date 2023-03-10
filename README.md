@@ -44,6 +44,7 @@ Check out [additional resources](#additional-resources) for recommended themes a
 
   *As per the documentation on GitHub, a fork repository shares the same code and visibility as the original "upstream" (the one that is forked) repository and is used when the user does not have a access to change or modify the original code.*
 
+To learn more about GitHub in depth, access the [additional resources](#additional-resources) provided.
 
 ### Step 4: Edit the **`_config.yml`** file
 - After successfully creating a fork repository, you can edit the **`_config.yml`** to enter the changes accordingly.
@@ -72,12 +73,12 @@ To delve deep into the configurations of a **`YAML`** file check out [additional
 
 The additional resources that are very useful in the process are listed below:
 
-- Link to a great [MarkDown Tutorial](https://www.markdowntutorial.com/)
+- Link to a great [Markdown Tutorial](https://www.markdowntutorial.com/)
 - Link to an awesome [GitHub Tutorial](https://docs.github.com/en/get-started/quickstart/hello-world)
-- Purchase link for Andrew Etter's Book, [Modern Technical Writing](https://www.amazon.ca/Modern-Technical-Writing-Introduction-Documentation-ebook/dp/B01A2QL9SS).
+- Purchase link for Andrew Etter's book, [Modern Technical Writing](https://www.amazon.ca/Modern-Technical-Writing-Introduction-Documentation-ebook/dp/B01A2QL9SS).
 - Interested in knowing more about YAML(file.yaml) or YML(file.yml), [check this tutorial](https://www.w3schools.io/file/yaml-introduction/).
 - Visit this link to install [Jekyll](https://jekyllrb.com/docs/installation/) on your personal computer
-- Below are two jekyll themes that I would highly recommend, but you can look for other Jekyll themes [here](https://jekyll-themes.com/categories/#resume).
+- Below are two Jekyll themes that I would highly recommend, but you can look for other Jekyll themes [here](https://jekyll-themes.com/categories/#resume).
 
     - [Modern Resume Theme by James Grant](https://jekyll-themes.com/modern-resume/)
     - [Gradfolio Jekyll Theme by Jitin Nair](https://jekyll-themes.com/gradfolio-jekyll-theme/)
